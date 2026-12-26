@@ -48,3 +48,7 @@ overview, a task-source deep-dive per source, the ADR index, the domains config
 walkthrough, and a troubleshooting page per failure class in `docs/agents/codebase-map.md`'s
 "Known gaps" section. Extend this repo the same way any WikiForge space is extended --
 `PUT /api/spaces/agent-manager/pages/:slug` with a template, or by hand.
+
+## License
+
+MIT, see `LICENSE`.
